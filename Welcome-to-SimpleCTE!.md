@@ -38,4 +38,4 @@ Screen can also be used to create new records, and to link and unlink records to
 
 ## Examples
 
-For some examples of how to use SimpleCTE, view the [How to Use](#How-to-Use-SimpleCTE) section.
+For some examples of how to use SimpleCTE, view the [How to Use SimpleCTE](https://github.com/WhoIsConch/SimpleCTE/wiki/How-To-Use-SimpleCTE) section.
